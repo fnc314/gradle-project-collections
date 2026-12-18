@@ -1,10 +1,9 @@
 [tools]
-  java = "26.0.2"
-  gradle = "9.9.2"
+  java = "27.0.1.1+4"
+  gradle = "9.9.4"
 
 [env]
   _ = { file = ".env.local" }
-  PROJECT_VERSION = "5.4.0"
-  JAVA_VERSION = "26"
-  # JAVA_HOME = "/Users/fnc314/.local/share/mise/installs/java/27.0.1+0"
+  PROJECT_VERSION = "5.5.0"
+  JAVA_VERSION = "27"
   AGENTS_PROJECT_DIR = "./.agents"
