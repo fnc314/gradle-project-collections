@@ -385,8 +385,8 @@
       <a href="#usage">Usage</a>
       <a href="./dokka/index.html">Dokka API</a>
       <a href="./javadoc/index.html">Javadoc</a>
-      <a href="https://github.com/fnc314/project-collections-gradle-settings-plugin" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://plugins.gradle.org/plugin/dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin" target="_blank" rel="noopener noreferrer" class="btn-portal">
+      <a href="https://github.com/fnc314/gradle-project-collections" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://plugins.gradle.org/plugin/dev.fnc314.gradle.plugins.project-collections.settings" target="_blank" rel="noopener noreferrer" class="btn-portal">
         <span class="material-symbols-outlined" style="font-size: 1.1rem;" aria-hidden="true">bolt</span>
         Plugin Portal
       </a>
@@ -407,7 +407,7 @@
 
   <main class="container" id="main-content">
     <section class="hero-card">
-      <div class="hero-badge">project-collections-gradle-settings-plugin &bull; v5.5.0</div>
+      <div class="hero-badge">gradle-project-collections &bull; v5.5.0</div>
       <h1>Nested Project Collections</h1>
       <p class="subtitle">
         A Gradle <code>Settings</code> convention plugin streamlining calls to <code>Settings.include(...)</code>
@@ -497,12 +497,12 @@
       <p>Apply the plugin directly in your <code>settings.gradle.kts</code>:</p>
       <pre><code>// settings.gradle.kts
 plugins {
-    id("dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin") version "5.5.0"
+    id("dev.fnc314.gradle.plugins.project-collections.settings") version "5.5.0"
 }</code></pre>
 
       <p>Or declare it within your <code>gradle/libs.versions.toml</code>:</p>
       <pre><code>[plugins]
-project-collections = { id = "dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin", version = "5.5.0" }</code></pre>
+project-collections = { id = "dev.fnc314.gradle.plugins.project-collections.settings", version = "5.5.0" }</code></pre>
     </section>
 
     <section class="code-section" id="usage">

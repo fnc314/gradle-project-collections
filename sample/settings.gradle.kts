@@ -11,13 +11,13 @@ pluginManagement {
 //  includeBuild("../")
 
   plugins {
-    id("dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin") version("5.5.0")
+    id("dev.fnc314.gradle.plugins.project-collections.settings") version("5.5.0")
   }
 
 }
 
 plugins {
-  id("dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin") version("5.5.0")
+  id("dev.fnc314.gradle.plugins.project-collections.settings") version("5.5.0")
 }
 
 projectCollections {
@@ -37,4 +37,4 @@ projectCollections {
 //  }
 }
 
-rootProject.name = "project-collections-gradle-settings-plugin-sample"
+rootProject.name = "gradle-project-collections-sample"

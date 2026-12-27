@@ -19,7 +19,7 @@ plugins {
   id("org.gradle.toolchains.foojay-resolver-convention") version("1.0.0")
 }
 
-rootProject.name = "project-collections-gradle-settings-plugin-root"
+rootProject.name = "gradle-project-collections-root"
 
 include(":plugin")
-project(":plugin").name = "project-collections-gradle-settings-plugin"
+project(":plugin").name = "gradle-project-collections"

@@ -67,7 +67,7 @@ jobs:
           gradle-version: wrapper
 
       - name: Publish Maven artifacts to GitHub Packages
-        run: ./gradlew :project-collections-gradle-settings-plugin:publishGprPublicationToGitHubPackagesRepository
+        run: ./gradlew :gradle-project-collections:publishGprPublicationToGitHubPackagesRepository
         env:
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -97,7 +97,7 @@ jobs:
           gradle-version: wrapper
 
       - name: Publish Plugin to Gradle Plugin Portal
-        run: ./gradlew :project-collections-gradle-settings-plugin:publishPlugins
+        run: ./gradlew :gradle-project-collections:publishPlugins
         env:
           GRADLE_PUBLISH_KEY: ${{ secrets.GRADLE_PUBLISH_KEY }}
           GRADLE_PUBLISH_SECRET: ${{ secrets.GRADLE_PUBLISH_SECRET }}
@@ -126,7 +126,7 @@ jobs:
           gradle-version: wrapper
 
       - name: Generate versioned Dokka documentation
-        run: ./gradlew :project-collections-gradle-settings-plugin:dokkaVersion :project-collections-gradle-settings-plugin:dokkaCapture
+        run: ./gradlew :gradle-project-collections:dokkaVersion :gradle-project-collections:dokkaCapture
 
       - name: Setup Pages
         uses: actions/configure-pages@v6

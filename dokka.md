@@ -10,20 +10,20 @@ See how to declare a dependency upon the plugin and consume/apply it.
 
 ### Usage - Plugin Dependency
 
-The plugin is published to the [`Gradle` Plugin Portal](https://plugins.gradle.org/plugin/com.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin).  Gradle should resolve the dependency automatically.
+The plugin is published to the [`Gradle` Plugin Portal](https://plugins.gradle.org/plugin/com.fnc314.gradle.plugins.settings.gradle-project-collections).  Gradle should resolve the dependency automatically.
 
 ### Usage - Plugin Application
 
 The plugin is applied in `settings.gradle[.kts]` files
 ```gradle
 plugins {
-    id("dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin") version("$latest_version")
+    id("dev.fnc314.gradle.plugins.project-collections.settings") version("$latest_version")
 }
 ```
 
 ## Source
 
-The source code is available [on `GitHub`](https://github.com/fnc314/project-collections-gradle-settings-plugin).
+The source code is available [on `GitHub`](https://github.com/fnc314/gradle-project-collections).
 
 # Package com.fnc314.gradle.plugins.settings
 

@@ -18,7 +18,7 @@ plugins {
   id("org.gradle.toolchains.foojay-resolver-convention")
 }
 
-rootProject.name = "project-collections-gradle-settings-plugin-build-logic"
+rootProject.name = "gradle-project-collections-build-logic"
 
 include(":project-extensions")
 include(":project-plugins")

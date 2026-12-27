@@ -13,4 +13,4 @@ plugins {
 }
 
 version = libs.versions.project.get()
-group = "dev.fnc314.gradle.plugins.settings"
+group = "dev.fnc314.gradle.plugins"

@@ -4,13 +4,13 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>dev.fnc314.gradle.plugins.settings</groupId>
-    <artifactId>project-collections-gradle-settings-plugin</artifactId>
+    <groupId>dev.fnc314.gradle.plugins</groupId>
+    <artifactId>gradle-project-collections</artifactId>
     <version>${env.PROJECT_VERSION}</version>
     <packaging>jar</packaging>
 
-    <name>project-collections-gradle-settings-plugin</name>
-    <url>https://github.com/fnc314/project-collections-gradle-settings-plugin</url>
+    <name>gradle-project-collections</name>
+    <url>https://github.com/fnc314/gradle-project-collections</url>
 
     <developers>
         <developer>
@@ -34,7 +34,7 @@
         <site>
             <id>github</id>
             <name>Github Repo</name>
-            <url>https://github.com/fnc314/project-collections-gradle-settings-plugin</url>
+            <url>https://github.com/fnc314/gradle-project-collections</url>
         </site>
         <repository>
             <id>github</id>
@@ -133,7 +133,7 @@
                     <sourceLinks>
                         <link>
                             <path>src</path>
-                            <url>https://github.com/fnc314/project-collections-gradle-settings-plugin/tree/master/src</url>
+                            <url>https://github.com/fnc314/gradle-project-collections/tree/master/src</url>
                             <lineSuffix>#L</lineSuffix>
                         </link>
                     </sourceLinks>

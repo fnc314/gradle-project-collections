@@ -2,15 +2,15 @@
 
 A Gradle convention `Settings` plugin to streamline calls to `Settings.include` for arbitrarily nested multi-project architectures.
 
-[![CI](https://github.com/fnc314/project-collections-gradle-settings-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/fnc314/project-collections-gradle-settings-plugin/actions/workflows/ci.yml)
-[![Version](https://img.shields.io/badge/version-5.5.0-blue.svg)](https://github.com/fnc314/project-collections-gradle-settings-plugin/releases)
-[![Gradle Plugin Portal](https://img.shields.io/badge/plugin--portal-dev.fnc314.project--collections-brightgreen.svg)](https://plugins.gradle.org/plugin/dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin)
+[![CI](https://github.com/fnc314/gradle-project-collections/actions/workflows/ci.yml/badge.svg)](https://github.com/fnc314/gradle-project-collections/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/badge/version-5.5.0-blue.svg)](https://github.com/fnc314/gradle-project-collections/releases)
+[![Gradle Plugin Portal](https://img.shields.io/badge/plugin--portal-dev.fnc314.project--collections-brightgreen.svg)](https://plugins.gradle.org/plugin/dev.fnc314.gradle.plugins.project-collections.settings)
 
 ## Overview
 
 As enterprise Gradle multi-project repositories grow, managing hundreds of manual `include(...)` statements across nested directories (`features`, `components`, `design-system`, `services`) quickly degrades into verbose, error-prone boilerplate.
 
-The `project-collections-gradle-settings-plugin` automatically discovers and registers nested subprojects based on declarative depth traversal rules, while adhering strictly to **Gradle Best Practices** (such as avoiding empty intermediate container projects and remaining fully compatible with the Gradle Configuration Cache and Project Isolation).
+The `gradle-project-collections` automatically discovers and registers nested subprojects based on declarative depth traversal rules, while adhering strictly to **Gradle Best Practices** (such as avoiding empty intermediate container projects and remaining fully compatible with the Gradle Configuration Cache and Project Isolation).
 
 ### Key Capabilities
 
@@ -34,7 +34,7 @@ Apply the plugin directly in your `settings.gradle.kts`:
 ```kotlin
 // settings.gradle.kts
 plugins {
-    id("dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin") version "5.5.0"
+    id("dev.fnc314.gradle.plugins.project-collections.settings") version "5.5.0"
 }
 ```
 
@@ -43,7 +43,7 @@ Or declare it within your version catalog:
 ```toml
 # gradle/libs.versions.toml
 [plugins]
-project-collections = { id = "dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin", version = "5.5.0" }
+project-collections = { id = "dev.fnc314.gradle.plugins.project-collections.settings", version = "5.5.0" }
 ```
 
 And apply via alias in `settings.gradle.kts`:
@@ -66,7 +66,7 @@ Configure the `projectCollections` extension in `settings.gradle.kts`:
 import java.io.File
 
 plugins {
-    id("dev.fnc314.gradle.plugins.settings.project-collections-gradle-settings-plugin") version "5.5.0"
+    id("dev.fnc314.gradle.plugins.project-collections.settings") version "5.5.0"
 }
 
 projectCollections {
@@ -121,9 +121,9 @@ No empty intermediate projects (`:features` or `:features:checkout`) are created
 
 ## Documentation
 
-* **Official Landing Page**: [https://project-collections-gradle-settings-plugin.fnc314.dev](https://project-collections-gradle-settings-plugin.fnc314.dev)
-* **API Documentation (Dokka)**: [API Reference](https://project-collections-gradle-settings-plugin.fnc314.dev/dokka/index.html)
-* **Javadoc Reference**: [Javadoc](https://project-collections-gradle-settings-plugin.fnc314.dev/javadoc/index.html)
+* **Official Landing Page**: [https://gradle-project-collections.fnc314.dev](https://gradle-project-collections.fnc314.dev)
+* **API Documentation (Dokka)**: [API Reference](https://gradle-project-collections.fnc314.dev/dokka/index.html)
+* **Javadoc Reference**: [Javadoc](https://gradle-project-collections.fnc314.dev/javadoc/index.html)
 
 ---
 
