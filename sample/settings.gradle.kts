@@ -11,13 +11,13 @@ pluginManagement {
 //  includeBuild("../")
 
   plugins {
-    id("dev.fnc314.gradle.plugins.project-collections.settings") version("6.0.2")
+    id("dev.fnc314.gradle.plugins.project-collections.settings") version("6.1.0")
   }
 
 }
 
 plugins {
-  id("dev.fnc314.gradle.plugins.project-collections.settings") version("6.0.2")
+  id("dev.fnc314.gradle.plugins.project-collections.settings") version("6.1.0")
 }
 
 projectCollections {
