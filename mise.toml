@@ -4,6 +4,6 @@
 
 [env]
   _ = { file = ".env.local" }
-  PROJECT_VERSION = "6.1.0"
+  PROJECT_VERSION = "6.2.0"
   JAVA_VERSION = "26"
   AGENTS_PROJECT_DIR = "./.agents"

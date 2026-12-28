@@ -2,6 +2,10 @@
 
 All notable changes across tagged `version/X.Y.Z` releases are listed below from newest to oldest. Each release lists up to 20 commit messages, with omitted historical commits summarized on the 21st bullet.
 
+## version/6.2.0 (2026-12-28)
+
+- docs: standardize changelog generation and add tasks/changelog sections to site
+
 ## version/6.1.0 (2026-12-28)
 
 - chore: target Java 26
