@@ -1,7 +1,7 @@
 [tools]
   gradle = "9.9.4"
-  java = "27.0.1.1+4"
+  java = "temurin-26.0.2.1+1"
   kotlin = "2.5.0"
 
 [env]
-  JAVA_VERSION = "27"
+  JAVA_VERSION = "26"

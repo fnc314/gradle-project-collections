@@ -23,7 +23,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>27</maven.compiler.release>
-        <kotlin.compiler.jvmTarget>27</kotlin.compiler.jvmTarget>
+        <kotlin.compiler.jvmTarget>26</kotlin.compiler.jvmTarget>
         <kotlin.version>2.4.21</kotlin.version>
         <dokka.version>2.2.0</dokka.version>
         <gradle.kotlin.dsl>5.2.0</gradle.kotlin.dsl>

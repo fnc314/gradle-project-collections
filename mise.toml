@@ -1,9 +1,9 @@
 [tools]
-  java = "27.0.1.1+4"
+  java = "temurin-26.0.2.1+1"
   gradle = "9.9.4"
 
 [env]
   _ = { file = ".env.local" }
   PROJECT_VERSION = "6.0.2"
-  JAVA_VERSION = "27"
+  JAVA_VERSION = "26"
   AGENTS_PROJECT_DIR = "./.agents"
