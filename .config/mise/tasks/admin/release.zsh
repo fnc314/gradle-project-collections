@@ -203,7 +203,9 @@ for DOCUMENTATION_FILE in "${DOCUMENTATION_FILES[@]}"; do
   sed -i '' -E 's/(version = ")[0-9]+\.[0-9]+\.[0-9]+(")/\1'"$VERSION"'\2/' "$DOCUMENTATION_FILE"
 done
 
-FILES_TO_ADD=("$TOML_FILE" "$PROPERTIES_FILE" "$BUILD_LOGIC_PROPERTIES" "$MISE_FILE" "$README_FILE" "$DOKKA_FILE" "${SAMPLE_SETTINGS_FILES[@]}")
+python3 scripts/generate_changelog.py --next-version "$VERSION" --html-target "$DOCS_INDEX" --html-target "$INDEX_FILE"
+
+FILES_TO_ADD=("$TOML_FILE" "$PROPERTIES_FILE" "$BUILD_LOGIC_PROPERTIES" "$MISE_FILE" "$README_FILE" "$DOKKA_FILE" "CHANGELOG.md" "${SAMPLE_SETTINGS_FILES[@]}")
 if [[ -f "$DOCS_INDEX" ]]; then
   FILES_TO_ADD+=("$DOCS_INDEX")
 fi

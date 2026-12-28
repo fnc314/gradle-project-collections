@@ -383,6 +383,8 @@
       <a href="#about">About</a>
       <a href="#setup">Setup</a>
       <a href="#usage">Usage</a>
+      <a href="#tasks">Tasks</a>
+      <a href="#changelog">Changelog</a>
       <a href="./dokka/index.html">Dokka API</a>
       <a href="./javadoc/index.html">Javadoc</a>
       <a href="https://github.com/fnc314/project-collections-gradle-settings-plugin" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -531,6 +533,270 @@ projectCollections {
 }</code></pre>
     </section>
   </main>
+
+  <section id="tasks" style="max-width: 960px; margin: 0 auto 2rem; padding: 0 1.5rem;">
+    <h2>Mise &amp; Gradle Tasks</h2>
+    <ul>
+      <li><code>./gradlew check</code> — Runs unit tests, functional tests, and plugin validation.</li>
+      <li><code>./gradlew publishPlugins</code> — Publishes the plugin to the Gradle Plugin Portal.</li>
+      <li><code>mise run release --minor</code> — Generates <code>CHANGELOG.md</code>, updates site HTML, bumps versions, tags, and pushes.</li>
+    </ul>
+  </section>
+
+  <section id="changelog" style="max-width: 960px; margin: 0 auto 3rem; padding: 0 1.5rem;">
+    <h2>Changelog</h2>
+    <div class="changelog-list">
+      <!-- CHANGELOG:START -->
+        <article class="changelog-release">
+          <h3>version/6.1.0 (2026-12-28)</h3>
+          <ul>
+          <li>chore: target Java 26</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/6.0.2 (2026-12-27)</h3>
+          <ul>
+          <li>chore(gradle): upgrade Gradle wrapper to 9.9.4</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/6.0.1 (2026-12-27)</h3>
+          <ul>
+          <li>chore(deps): update kotlin, dokka, and dependency-analysis plugin</li>
+          <li>docs: update Pages CNAME to gradle-project-collections.fnc314.dev</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/6.0.0 (2026-12-26)</h3>
+          <ul>
+          <li>refactor!: unify namespace to dev.fnc314.gradle.plugins and gradle-project-collections</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.5.0 (2026-12-18)</h3>
+          <ul>
+          <li>chore(release): bump version to 5.5.0</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.4.0 (2026-11-27)</h3>
+          <ul>
+          <li>fix(dokka): filter dokka includes to dokka.md only</li>
+          <li>feat: redesign documentation, landing page, and add comprehensive unit and functional tests</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.3.0 (2026-11-27)</h3>
+          <ul>
+          <li>fix(release): fix sed regex escaping in release task</li>
+          <li>fix: lower JDK compatibility target to 17</li>
+          <li>feat: standardize release task and update KDoc tags</li>
+          <li>docs: modernize homepage with Material Design 3 and CNAME</li>
+          <li>Release process enhancements</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.2.2 (2026-11-23)</h3>
+          <ul>
+          <li>5.2.2</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.2.1 (2026-11-22)</h3>
+          <ul>
+          <li>5.2.1</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.2.0 (2026-11-22)</h3>
+          <ul>
+          <li>version 5.2.0 changes</li>
+          <li>github action @ jdk-27</li>
+          <li>5.1.1</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.1.1 (2026-10-29)</h3>
+          <ul>
+          <li>5.1.1</li>
+          <li>5.1.0</li>
+          <li>junio changes</li>
+          <li>deps</li>
+          <li>moves to temurin-26.0.2+10 for java</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.0.3 (2026-08-27)</h3>
+          <ul>
+          <li>fixes project naming conflicts</li>
+          <li>5.0.3; source link fixes</li>
+          <li>5.0.3; source link fixes</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.0.2 (2026-08-27)</h3>
+          <ul>
+          <li>5.0.2; source link fixes</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.0.1 (2026-08-27)</h3>
+          <ul>
+          <li>5.0.1</li>
+          <li>fixes url for linking to GitHub</li>
+          <li>Comment out TYPESAFE_PROJECT_ACCESSORS feature preview</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/5.0.0 (2026-08-27)</h3>
+          <ul>
+          <li>5.0.0; Fixes sample and allows the flattening of `include`-d projects as per best practices from Gradle; migrates to suggested gradle project structure</li>
+          <li>PRs to main now fire docs</li>
+          <li>stops pushes on main from firing deploys</li>
+          <li>removes two actions</li>
+          <li>GITHUB_TOKEN</li>
+          <li>root.init.gradle.kts</li>
+          <li>jdk version</li>
+          <li>removes gradle.properties declaration breaking github actions</li>
+          <li>regen docs</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/4.0.6 (2026-08-22)</h3>
+          <ul>
+          <li>4.0,6</li>
+          <li>new github action</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/4.0.5 (2026-08-22)</h3>
+          <ul>
+          <li>4.0.5</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/4.0.4 (2026-08-22)</h3>
+          <ul>
+          <li>4.0.4</li>
+          <li>docs</li>
+          <li>updates other version marks to 4.0.3</li>
+          <li>prefers explicit `and` over `&amp;&amp;` in comparisons</li>
+          <li>.github/workflows/static.yml</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/4.0.3 (2026-08-21)</h3>
+          <ul>
+          <li>4.0.3</li>
+          <li>Publish docs/dokka github action</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/4.0.2 (2026-08-20)</h3>
+          <ul>
+          <li>4.0.2</li>
+          <li>suppresses the redirection in generated XML</li>
+          <li>fixes for publishing tasks</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/4.0.1 (2026-08-20)</h3>
+          <ul>
+          <li>4.0.1</li>
+          <li>updates sample; fixes looping logic</li>
+          <li>clean ups</li>
+          <li>trying to fix publication issues</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/4.0.0 (2026-08-19)</h3>
+          <ul>
+          <li>testing script</li>
+          <li>versioned docs and restructuring</li>
+          <li>libs.versions.toml updates; logic tweak</li>
+          <li>4.0.0</li>
+          <li>gradle fixes</li>
+          <li>repackages</li>
+          <li>updates dependencies; migrates to fnc314.dev</li>
+          <li>.kdocer.yaml</li>
+          <li>Kotlin@2.4.0</li>
+          <li>Change fileChecker to fileSpec in README</li>
+          <li>sample kotlin@2.3.21</li>
+          <li>gradle@9.5.0</li>
+          <li>gradle@9.5.0</li>
+          <li>updated kotlin dependency; project to 3.0.2</li>
+          <li>new doc versions</li>
+          <li>gradle and kotlin deps upped</li>
+          <li>removes code from bad merge</li>
+          <li>task dependency logic moved</li>
+          <li>task dependency</li>
+          <li>task dependency</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/3.0.1 (2026-03-30)</h3>
+          <ul>
+          <li>Dokka@2.2.0; project@3.0.1</li>
+          <li>indentation</li>
+          <li>org.gradle.configureondemand = true</li>
+          <li>gradle configurations</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/3.0.0 (2026-03-05)</h3>
+          <ul>
+          <li>kotlinSourcesJar removed from publishing.publications</li>
+          <li>release.sh</li>
+          <li>moves from buildSrc to build-logic</li>
+          <li>release.sh</li>
+          <li>formatting</li>
+          <li>sample dependency update</li>
+          <li>reindent; dependency updates; 3.0.0 docs</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/2.0.0 (2025-08-12)</h3>
+          <ul>
+          <li>2.0.0</li>
+          <li>2.0.0 - Sample fixes</li>
+          <li>2.0.0</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/1.0.7 (2025-07-21)</h3>
+          <ul>
+          <li>version to 1.0.7</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/1.0.6 (2025-07-21)</h3>
+          <ul>
+          <li>pause 1.0.7</li>
+          <li>1.0.6</li>
+          <li>1.0.5</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/1.0.4 (2025-07-16)</h3>
+          <ul>
+          <li>initial commit</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/1.0.3 (2025-07-16)</h3>
+          <ul>
+          <li>initial commit</li>
+          </ul>
+        </article>
+        <article class="changelog-release">
+          <h3>version/1.0.0 (2025-07-16)</h3>
+          <ul>
+          <li>initial commit</li>
+          </ul>
+        </article>
+        <!-- CHANGELOG:END -->
+    </div>
+  </section>
 
   <footer role="contentinfo">
     <p>&copy; 2026 Franco N. Colaizzi &bull; <a href="https://www.fnc314.dev/" target="_blank" rel="noopener noreferrer">fnc314.dev</a> &bull; Licensed under MIT</p>
